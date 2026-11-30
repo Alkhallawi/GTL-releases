@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.3",
-    "sha256":  "18e82d81c712a7f88bf1ffcd6f7051f256f99dda9babac7165a1f927c90c42f4",
-    "notes":  "مدى دوران الكاميرا صار بقيمة RawInputOffset الحقيقية (0.10 - 0.45)",
+    "version":  "1.0.4",
+    "sha256":  "6dbd291155ff2caf2ebd80b6acdcf338734ba3b80651ce7ae4f8d9953e4b1613",
+    "notes":  "نافذة تحديث تظهر تلقائيًا عند فتح البرنامج",
     "date":  "2026-11-30"
 }
